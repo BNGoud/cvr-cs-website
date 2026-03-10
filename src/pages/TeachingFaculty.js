@@ -285,7 +285,7 @@ const TeachingFaculty = () => {
     {
       name: 'Mr.P.Kranthi Kiran  ',
       designation: "Assistant Professor",
-      joined: '02/12/2025',
+      joined: '23/01/2026',
       imageUrl: "/Teaching/Kranthi_Kiran.jpeg",
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/62387"
     },
