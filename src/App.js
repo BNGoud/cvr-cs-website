@@ -2,7 +2,7 @@ import React from 'react';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Home from './pages/Home';
 import 'bootstrap/dist/css/bootstrap.min.css';
-import Teaching from './pages/Teaching';
+//import Teaching from './pages/Teaching';
 import NonTeaching from './pages/NonTeaching';
 import Objectives from './pages/Objectives'
 import AcademicCalendar from './pages/AcademicCalendar'
@@ -21,7 +21,6 @@ const App = () => {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="Home.js" element={<Home />} />
-        <Route path="Teaching.js" element={<Teaching />} />
         <Route path="NonTeaching.js" element={<NonTeaching />} />
         <Route path="Objectives.js" element={<Objectives />} />
         <Route path="AcademicCalendar.js" element={<AcademicCalendar />} />

@@ -252,6 +252,20 @@ const Teaching = () => {
         imageUrl: "/Teaching/Prathyusha.png",
         profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/54183"
         },
+        {
+        name: 'Mr. Adimalla Pavan Kumar ',
+        designation: "Assistant Professor",
+        joined: '10/11/2025',
+        imageUrl: "/Teaching/Pavan.jpeg",
+        profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/58534"
+        },
+        {
+        name: 'Mr. Ramtenki Santhosh ',
+        designation: "Assistant Professor",
+        joined: '10/11/2025',
+        imageUrl: "/Teaching/Santhosh.jpeg",
+        profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/58533"
+        },
         
     ];
 

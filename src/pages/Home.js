@@ -102,7 +102,7 @@ const Home = () => {
         { number: '2', role: 'Professors' },
         { number: '4', role: 'Associate Professors' },
         { number: '7', role: 'Sr. Assistant Professors' },
-        { number: '12', role: 'Assistant Professors' },
+        { number: '17', role: 'Assistant Professors' },
         { number: '3', role: 'Programmers and Admins' },
         { number: '2', role: 'Office Staff' },
     ];
