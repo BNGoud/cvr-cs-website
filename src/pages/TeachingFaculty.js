@@ -213,7 +213,7 @@ const TeachingFaculty = () => {
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37435"
     },
     {
-      name: 'Mr. B.Naresh,',
+      name: 'Mr. B.Naresh',
       designation: "Assistant Professor",
       joined: '01/02/2023',
       imageUrl: "/Teaching/Naresh.jpg",
