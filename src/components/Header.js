@@ -16,22 +16,27 @@ const style = `
 }
 nav{
   display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 50px;
+  // flex-wrap: wrap;
+  // justify-content: center;
+  // align-items: center;
+  padding: 10px;
 
 }
 .navbar-custom {
   background: linear-gradient(to right, #fb59b5ff, #00008b); /* Custom gradient */
   
   display: flex;
-  justify-content: space-evenly;
+  flex-wrap: wrap;
+  justify-content:center;
   align-items: center;
 }
 
 .navbar-custom .nav-link {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
   padding: 0px;
-  margin:0 35px;
+  margin:0 20px;
   color: white !important;
   font-weight: bold;
   font-family: 'Times New Roman', Times, serif;
@@ -45,9 +50,9 @@ nav{
   border-radius: 5px;
 }
 
-.navbar-toggler-icon {
-  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
-}
+// .navbar-toggler-icon {
+//   background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+// }
 .dropdown-menu-custom {
     border: none;
     border-radius: 0;
@@ -144,7 +149,7 @@ const Header = () => {
         </div>
       </Container>
         {/* Navigation Bar */}
-        <Navbar expand="lg" className="navbar-custom">
+        <Navbar expand="md" className="navbar-custom">
             <Container class="">
             <Navbar.Toggle aria-controls="basic-navbar-nav" />
             <Navbar.Collapse id="basic-navbar-nav">
@@ -177,8 +182,9 @@ const Header = () => {
                 {/* <NavDropdown title="Student Corner" id="student-corner-nav-dropdown" menuVariant="light" className="dropdown-menu-custom">
                     <NavDropdown.Item href="gallery.js" className="dropdown-item">Gallery</NavDropdown.Item>
                     <NavDropdown.Item href="placements.js" className="dropdown-item">Placements</NavDropdown.Item>
-                    <NavDropdown.Item href="eresources.js" className="dropdown-item">E-Resources</NavDropdown.Item>
+                    <NavDropdown.Item href="EResources.js" className="dropdown-item">E-Resources</NavDropdown.Item>
                 </NavDropdown> */}
+                <Nav.Link href="EResources.js">E-Resources</Nav.Link>
 
                 {/* Publications Hub Dropdown Menu */}
                 {/* <NavDropdown title="Publications Hub" id="publications-hub-nav-dropdown" menuVariant="light" className="dropdown-menu-custom">

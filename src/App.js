@@ -13,6 +13,7 @@ import About from './pages/About';
 import Research from './pages/Research';
 import TeachingFaculty from './pages/TeachingFaculty';
 import Infrastructure from './pages/Infrastructure';
+import EResources from './pages/EResources';
 
 
 const App = () => {
@@ -31,6 +32,7 @@ const App = () => {
         <Route path="Research.js" element={<Research />} />
         <Route path="TeachingFaculty.js" element={<TeachingFaculty />} />
         <Route path="Infrastructure.js" element={<Infrastructure />} /> 
+        <Route path="EResources.js" element={<EResources />} /> 
       </Routes>
     </Router>
   

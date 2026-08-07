@@ -114,13 +114,13 @@ const TeachingFaculty = () => {
       imageUrl: "/Teaching/Raja.jpg",
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37421"
     },
-    {
-      name: 'Dr. V. Deepika ',
-      designation: "Associate Professor",
-      joined: '05/05/2022',
-      imageUrl: "/Teaching/Deepika.jpg",
-      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37422"
-    },
+    // {
+    //   name: 'Dr. V. Deepika ',
+    //   designation: "Associate Professor",
+    //   joined: '05/05/2022',
+    //   imageUrl: "/Teaching/Deepika.jpg",
+    //   profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37422"
+    // },
     {
       name: 'Mrs. G Sunitha Rekha',
       designation: "Sr. Assistant Professor",
@@ -171,6 +171,20 @@ const TeachingFaculty = () => {
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37434"
     },
     {
+      name: 'Mr. Ravindrareddy Chilukuri',
+      designation: "Sr. Assistant Professor",
+      joined: '',
+      imageUrl: "/Teaching/Ravindrareddy.jpg",
+      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37437"
+    },
+    {
+      name: 'Mr. Ediga Amarnath Goud',
+      designation: "Sr. Assistant Professor",
+      joined: '23/12/2024',
+      imageUrl: "/Teaching/AmarnathGoud.jpg",
+      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/39591"
+    },
+    {
       name: 'Mr. Avinash Amaranayani',
       designation: "Assistant Professor",
       joined: '06/07/2019',
@@ -219,20 +233,7 @@ const TeachingFaculty = () => {
       imageUrl: "/Teaching/Naresh.jpg",
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37436"
     },
-    {
-      name: 'Mr. Ravindrareddy Chilukuri',
-      designation: "Assistant Professor",
-      joined: '',
-      imageUrl: "/Teaching/Ravindrareddy.jpg",
-      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37437"
-    },
-    {
-      name: 'Mr. Ediga Amarnath Goud',
-      designation: "Assistant Professor",
-      joined: '23/12/2024',
-      imageUrl: "/Teaching/AmarnathGoud.jpg",
-      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/39591"
-    },
+    
     {
       name: 'Mr. B.Mahender Reddy ',
       designation: "Assistant Professor",

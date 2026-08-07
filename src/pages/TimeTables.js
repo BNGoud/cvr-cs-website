@@ -77,19 +77,19 @@ import { Container, Row, Col, Card } from 'react-bootstrap';
         // },
         {
         year: 'II Year',
-        regulation: '2025-26 - R22',
+        regulation: '2026-27   R25',
         pdfUrl: 'TimeTables/II-I.pdf',
         iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
         },
         {
         year: 'III Year',
-        regulation: '2025-26 - R22',
+        regulation: '2026-27   R22',
         pdfUrl: 'TimeTables/III-I.pdf',
         iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
         },
         {
         year: 'IV Year',
-        regulation: '2025-26 - R22',
+        regulation: '2026-27   R22',
         pdfUrl: 'TimeTables/IV-I.pdf',
         iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
         },
