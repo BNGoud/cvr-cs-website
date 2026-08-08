@@ -1,135 +1,68 @@
-import React, { useState } from "react";
-import "../css/EResources.css";
+import React from "react";
 
 function SubjectCard({ subject }) {
-
-    const [expanded, setExpanded] = useState(false);
-
+    // Get icon based on resource type
     const getIcon = (type) => {
-
         switch (type) {
-
-            case "PDF":
-                return "📄";
-
-            case "PPT":
-                return "📊";
-
-            case "VIDEO":
-                return "🎥";
-
+            case "PDF": return "📄";
+            case "PPT": return "📊";
+            case "VIDEO": return "🎥";
+            case "LINK":
+                return "🔗";
             default:
                 return "📁";
-
         }
-
     };
-
     return (
-
         <div className="subject-card">
-
-            {/* Card Header */}
-            <div
-                className="subject-header"
-                onClick={() => setExpanded(!expanded)}
-            >
+            {/* Normal Subject Card */}
+            <div className="subject-main">
                 <div className="subject-icon">
-
                     {subject.icon}
-
                 </div>
-
                 <div className="subject-details">
-
-                    <h3>{subject.subjectName}</h3>
-
-                    <p>{subject.subjectCode}</p>
-
+                    <h3>
+                        {subject.subjectName}
+                    </h3>
+                    <p>
+                        {subject.subjectCode}
+                    </p>
                 </div>
-
-                <div className="expand-icon">
-
-                    {expanded ? "▲" : "▼"}
-
+                <div className="resource-count">
+                    {subject.resources.length} Resources Available
                 </div>
-
             </div>
-
-
-            {/* Resource Count */}
-
-            <div className="resource-count">
-
-                {subject.resources.length} Resources Available
-
-            </div>
-
-
-            {/* Expand Resources */}
-
-            {expanded && (
-
-                <div className="resource-list">
-
+            {/* Resources Overlay */}
+            <div className="resources-overlay">
+                <div className="overlay-title">
+                    {subject.icon} {subject.subjectName}
+                </div>
+                <div className="overlay-resource-list">
                     {subject.resources.map((resource, index) => (
-
                         <div
-                            className="resource-item"
+                            className="overlay-resource-item"
                             key={index}
                         >
-
-                            <div className="resource-info">
-
+                            <div className="resource-name">
                                 <span className="resource-icon">
-
                                     {getIcon(resource.type)}
-
                                 </span>
-
-                                <span className="resource-title">
-
+                                <span>
                                     {resource.title}
-
                                 </span>
-
                             </div>
-
-
-                            <div className="resource-actions">
-
-                                <a
-                                    href={resource.viewLink}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="view-btn"
-                                >
-                                    View
-                                </a>
-                        {/*     <a
-                                    href={resource.downloadLink}
-                                    download={resource.type === "PDF"}
-                                    target="_blank"
-                                    rel="noopener noreferrer"
-                                    className="download-btn"
-                                >
-                                    Download
-                                </a>*/}
-
-                            </div>
-
+                            <a
+                                href={resource.viewLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="resource-view-btn"
+                            > View</a>
                         </div>
-
                     ))}
-
                 </div>
-
-            )}
-
+            </div>
         </div>
-
     );
-
 }
 
 export default SubjectCard;
