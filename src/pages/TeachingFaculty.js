@@ -95,7 +95,7 @@ const TeachingFaculty = () => {
     },
     {
       name: 'Dr. M. Radha',
-      designation: "Associate Professor ",
+      designation: "Professor ",
       joined: '01/03/2021',
       imageUrl: "/Teaching/Radha.jpg",
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37419"
@@ -171,6 +171,13 @@ const TeachingFaculty = () => {
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37434"
     },
     {
+      name: 'Mrs. K. Swathi',
+      designation: "Sr. Assistant Professor",
+      joined: '01/07/2020',
+      imageUrl: "/Teaching/Swathi.jpg",
+      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37429"
+    },
+    {
       name: 'Mr. Ravindrareddy Chilukuri',
       designation: "Sr. Assistant Professor",
       joined: '',
@@ -198,13 +205,7 @@ const TeachingFaculty = () => {
       imageUrl: "/Teaching/VasanthaLakshmi.jpg",
       profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37428"
     },
-    {
-      name: 'Mrs. K. Swathi',
-      designation: "Assistant Professor",
-      joined: '01/07/2020',
-      imageUrl: "/Teaching/Swathi.jpg",
-      profileLink: "https://portal.vmedulife.com/institute/Faculty/viewDetails/Cvr-Telangana/37429"
-    },
+    
     {
       name: 'Mr. Gadidala Venkatesh',
       designation: "Assistant Professor",

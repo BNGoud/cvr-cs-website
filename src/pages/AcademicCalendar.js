@@ -69,28 +69,28 @@ import { Container, Row, Col, Card } from 'react-bootstrap';
 `;
 
     const calendarData = [
-        // {
-        // year: 'I Year',
-        // regulation: '2025-26 - R25',
-        // pdfUrl: 'AcademicCalendar/I-I&II(2025-26).pdf',
-        // iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
-        // },
+        {
+        year: 'I Year',
+        regulation: '2026-27 - R25',
+        pdfUrl: 'AcademicCalendar/I-I&II(2026-27).pdf',
+        iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
+        },
         {
         year: 'II Year',
-        regulation: '2025-26 - R22',
-        pdfUrl: 'AcademicCalendar/II-I&II(2025-26).pdf',
+        regulation: '2026-27 - R25',
+        pdfUrl: 'AcademicCalendar/II-I&II(2026-27).pdf',
         iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
         },
         {
         year: 'III Year',
-        regulation: '2025-26 - R22',
-        pdfUrl: 'AcademicCalendar/III-I&II(2025-26).pdf',
+        regulation: '2026-27 - R22',
+        pdfUrl: 'AcademicCalendar/III-I&II(2026-27).pdf',
         iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
         },
         {
         year: 'IV Year',
-        regulation: '2025-26 - R22',
-        pdfUrl: 'AcademicCalendar/IV-I&II(2025-26).pdf',
+        regulation: '2026-27 - R22',
+        pdfUrl: 'AcademicCalendar/IV-I&II(2026-27).pdf',
         iconUrl: 'https://placehold.co/64x64/4682B4/fff?text=%E2%9C%85',
         },
     ];
