@@ -54,6 +54,126 @@
 
 
 /* =====================================================
+   E-RESOURCES HEADING
+===================================================== */
+
+.eresources-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.eresources-title h1 {
+    font-size: 52px;
+    font-weight: 600;
+    color: #0b5ed7;
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+}
+/* =====================================================
+   E-RESOURCES DESCRIPTION
+===================================================== */
+
+.eresources-description {
+    max-width: 1000px;
+    margin: 0 auto 30px auto;
+    text-align: center;
+}
+
+.eresources-description p {
+    font-size: 20px;
+    line-height: 1.7;
+    color: #000000fe;
+    margin: 0;
+    font-family:'Times New Roman', Times, serif;
+}
+
+
+/* =====================================================
+   ACADEMIC YEAR SECTION
+===================================================== */
+
+.academic-years {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.academic-years h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 20px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight:600;
+}
+
+
+/* =====================================================
+   ACADEMIC YEAR BUTTONS
+===================================================== */
+
+.year-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+
+/* Year Button */
+
+.year-link {
+    min-width: 150px;
+    padding: 12px 22px;
+
+    border: 2px solid #0b5ed7;
+    border-radius: 8px;
+
+    background-color: white;
+    color: #0b5ed7;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+        background-color 0.3s ease,
+        color 0.3s ease,
+        transform 0.2s ease,
+        box-shadow 0.3s ease;
+}
+
+
+/* Hover */
+
+.year-link:hover {
+    background-color: #0b5ed7;
+    color: white;
+
+    transform: translateY(-2px);
+
+    box-shadow: 0 5px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+/* Selected Academic Year */
+
+.year-link.active {
+    background-color: #0b5ed7;
+    color: white;
+
+    box-shadow: 0 5px 15px rgba(11, 94, 215, 0.30);
+}
+
+.year-subjects h2{
+    font-size: 32px;
+    color: #4007ea;
+    margin-bottom: 20px;
+    font-family:'Times New Roman', Times, serif;
+    font-weight:600;
+}
+
+/* =====================================================
    SUBJECT GRID
 ===================================================== */
 

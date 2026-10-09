@@ -1,7 +1,8 @@
 const resourcesData = [
   {
     id:1,
-    subjectName:"Linux & Shell Programming",
+    academicYear: "2023-2024",
+    subjectName:"Malware_Analysis_and_Detection",
     // subjectCode:"CS501",
     // icon:"🌐",
     resources:[
@@ -13,8 +14,8 @@ const resourcesData = [
         // },
         
         {
-            title:"Lecture Notes",
-            type:"Link",
+            title:"PPT",
+            type:"PDF",
             viewLink:"https://linuxshellscriptingpractice.netlify.app/",
             // downloadLink:"/resources/WebTechnologies/PPT.pdf"
         },
@@ -24,6 +25,7 @@ const resourcesData = [
 
   {
     id:2,
+    academicYear: "2023-2024",
     subjectName:"Ethical Hacking",
     // subjectCode:"CS302",
     // icon:"🗄️",
@@ -39,6 +41,7 @@ const resourcesData = [
   },
   {
     id:3,
+    academicYear: "2023-2024",
     subjectName:"Computer Organization and Architecture",
     // subjectCode:"CS302",
     // icon:"🗄️",
@@ -54,6 +57,7 @@ const resourcesData = [
   {
     id:4,
     subjectName:"WEB TECHNOLOGIES",
+    academicYear: "2024-2025",
     // subjectCode:"CS302",
     // icon:"🗄️",
     resources:[
@@ -67,6 +71,7 @@ const resourcesData = [
   },
   {
     id:5,
+    academicYear: "2024-2025",
     subjectName:"Foundations of Cyber Security",
     // subjectCode:"CS302",
     // icon:"🗄️",
@@ -82,6 +87,7 @@ const resourcesData = [
   },
   {
     id:6,
+    academicYear: "2024-2025",
     subjectName:"Malware Analysis and Detection",
     // subjectCode:"CS302",
     // icon:"🗄️",
@@ -96,6 +102,7 @@ const resourcesData = [
   },
   {
     id:7,
+    academicYear: "2024-2025",
     subjectName:"Secure Software Engineering",
     // subjectCode:"CS302",
     // icon:"🗄️",
@@ -111,6 +118,7 @@ const resourcesData = [
   },
   {
     id:8,
+    academicYear: "2025-2026",
     subjectName:"Wireless Networking & Mobile Computing",
     // subjectCode:"CS302",
     // icon:"🗄️",
@@ -120,6 +128,150 @@ const resourcesData = [
             type:"PPT",
             viewLink:"E-Resources/Wireless Networking & Mobile Computing.pdf",
             downloadLink:"E-Resources/Wireless Networking & Mobile Computing.pdf"
+        },
+        
+      ]
+  },
+{
+    id:9,
+    academicYear: "2025-2026",
+    subjectName:"Blockchain Technology",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/BlockchainTechnology.pdf",
+            downloadLink:"E-Resources/BlockchainTechnology.pdf"
+        },
+        
+      ]
+  },
+  {
+    id:10,
+    academicYear: "2025-2026",
+    subjectName:"Cryptography and Network security",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/Cryptography_and_Network security.pdf",
+            downloadLink:"E-Resources/Cryptography_and_Network security.pdf"
+        },
+        
+      ]
+  },
+  {
+    id:11,
+    academicYear: "2025-2026",
+    subjectName:"COMPUTER NETWORKS",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/COMPUTER_NETWORKS.pdf",
+            downloadLink:"E-Resources/COMPUTER_NETWORKS.pdf"
+        },
+        
+      ]
+  },
+  {
+    id:12,
+    academicYear: "2025-2026",
+    subjectName:"Foundations of Cybersecurity",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/Foundations_of_Cybersecurity.pdf",
+            downloadLink:"E-Resources/Foundations_of_Cybersecurity.pdf"
+        },
+        
+      ]
+  },
+  {
+    id:13,
+    academicYear: "2026-2027",
+    subjectName:"Automata Theory and Compiler Design",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/Automata Theory and Compiler Design.pdf",
+            downloadLink:"E-Resources/Automata Theory and Compiler Design.pdf"
+        },
+        
+      ]
+  },
+  {
+    id:14,
+    academicYear: "2026-2027",
+    subjectName:"Cloud Security",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/Cloud Security.pdf",
+            downloadLink:"E-Resources/Cloud Security.pdf"
+        },
+        
+      ]
+  },
+    {
+    id:15,
+    academicYear: "2026-2027",
+    subjectName:"IOT and SS",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/IOT and SS.pdf",
+            downloadLink:"E-Resources/IOT and SS.pdf"
+        },
+        
+      ]
+  },
+  {
+    id:16,
+    academicYear: "2026-2027",
+    subjectName:"JAVA PROGRAMMING",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/JAVA PROGRAMMING.pdf",
+            downloadLink:"E-Resources/JAVA PROGRAMMING.pdf"
+        },
+        
+      ]
+  },
+{
+    id:17,
+    academicYear: "2026-2027",
+    subjectName:"Database Management System",
+    // subjectCode:"CS302",
+    // icon:"🗄️",
+    resources:[
+        {
+            title:"PPT",
+            type:"PPT",
+            viewLink:"E-Resources/Database Management System.pdf",
+            downloadLink:"E-Resources/Database Management System.pdf"
         },
         
       ]
