@@ -16,8 +16,8 @@ const resourcesData = [
         {
             title:"PPT",
             type:"PDF",
-            viewLink:"https://linuxshellscriptingpractice.netlify.app/",
-            // downloadLink:"/resources/WebTechnologies/PPT.pdf"
+            viewLink:"E-Resources/Malware_Analysis_and_Detection.pdf",
+            downloadLink:"E-Resources/Malware_Analysis_and_Detection.pdf"
         },
       ]
 
@@ -275,6 +275,29 @@ const resourcesData = [
         },
         
       ]
+  },
+  {
+    id:1,
+    academicYear: "2026-2027",
+    subjectName:"Linux & Shell Programming",
+    // subjectCode:"CS501",
+    // icon:"🌐",
+    resources:[
+        // {
+        //     title:"Syllabus",
+        //     type:"PDF",
+        //     viewLink:"/resources/WebTechnologies/Syllabus.pdf",
+        //     downloadLink:"/resources/WebTechnologies/Syllabus.pdf"
+        // },
+        
+        {
+            title:"Link",
+            type:"PDF",
+            viewLink:"https://linuxshellscriptingpractice.netlify.app/",
+            
+        },
+      ]
+
   },
   // {
   //   id:1,
